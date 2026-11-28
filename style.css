@@ -183,3 +183,16 @@ h2 { font-size: clamp(31px, 4vw, 48px); line-height: 1.18; letter-spacing: -1.8p
 @media (prefers-reduced-motion: reduce) {
   .will-reveal { opacity: 1; transform: none; transition: none; }
 }
+/* Add this block at the end of style.css */
+.badge-gallery-heading { margin-top: 42px; }
+.badge-gallery-heading .fine-print { max-width: 760px; margin-top: 7px; }
+.badge-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; margin-top: 18px; }
+.badge-credential { display: grid; grid-template-columns: 94px minmax(0, 1fr); gap: 13px; align-items: start; padding: 17px; border: 1px solid var(--line); border-radius: 11px; background: linear-gradient(145deg, rgba(20,31,51,.88), rgba(12,19,32,.92)); transition: transform .25s, border-color .25s; min-width: 0; }
+.badge-credential:hover { transform: translateY(-3px); border-color: rgba(105,198,255,.4); }
+.badge-art { width: 94px; height: 62px; border: 1px solid var(--line); border-radius: 7px; background-color: #111a2b; background-image: url("assets/certifications/badge-sprite.jpg"); background-repeat: no-repeat; background-size: 400% 400%; background-position: var(--badge-x, 0%) var(--badge-y, 0%); }
+.badge-copy { min-width: 0; }
+.badge-copy .credential-type { margin: 0 0 7px; font-size: 7px; line-height: 1.45; }
+.badge-copy h3 { font-size: 12px; line-height: 1.5; margin: 0 0 6px; overflow-wrap: anywhere; }
+.badge-copy p { color: var(--muted); font-size: 9px; line-height: 1.65; }
+@media (max-width: 900px) { .badge-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .badge-gallery { grid-template-columns: 1fr; } }
