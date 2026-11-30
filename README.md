@@ -1,29 +1,22 @@
-# Surya Kumar Jetty — Portfolio Website
+# Surya Kumar Jetty — Updated Portfolio
 
-A responsive, dark futuristic personal portfolio built with plain HTML, CSS and JavaScript.
+This package contains the corrected portfolio HTML and the additional badge gallery.
 
 ## Files
-- `index.html` — page content and structure
-- `style.css` — visual design and responsive layout
-- `script.js` — mobile navigation, current year and reveal animations
-- `assets/` — place optional public resume PDF or profile image here
+- `index.html` — corrected page, including 12 additional badge/course cards
+- `style.css` — original site styles plus responsive badge-gallery styles
+- `script.js` — original navigation and reveal behaviour
+- `assets/certifications/badge-sprite.jpg` — badge artwork used by the gallery
 
-## Run locally
-Open `index.html` in a browser. No build tools or package installation are required.
+## Update your GitHub Pages repository
+1. Download and extract this ZIP.
+2. In `suryajetty/suryajetty.github.io`, replace the existing `index.html` and `style.css` with the versions from this package.
+3. Upload the `assets` folder, preserving the path `assets/certifications/badge-sprite.jpg`.
+4. Keep your existing `script.js` (the included copy is unchanged).
+5. Commit the changes to the `main` branch. GitHub Pages will redeploy automatically.
 
-## Publish with GitHub Pages
-1. Create a **public** GitHub repository named `suryajetty.github.io`.
-2. Upload the contents of this folder to the repository root (not the enclosing folder).
-3. Open repository **Settings → Pages**.
-4. Under Build and deployment, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/(root)`, then Save.
-6. Wait for the Pages deployment to complete. The site should be available at:
-   https://suryajetty.github.io/
-
-## Personalization notes
-- Check all dates, titles and project details before publishing.
-- The phone number and employer email from the source resume have intentionally not been published.
-- Add a PDF resume only if you are comfortable making its contents public. Place it in `assets/` and add a link in the HTML.
-- The AI section is labelled as a learning focus, not claimed as established professional AI engineering experience.
-- The project cards link to your public GitHub repositories. Verify each repository is public and that its README accurately describes the current implementation.
-- This site uses Google Fonts from the internet; if unavailable, it falls back to sans-serif fonts.
+## Notes
+- The uploaded `index(1).html` had the badge names pasted as plain text. This version replaces that block with valid responsive HTML cards.
+- The badge artwork is a 4-by-4 contact-sheet sprite; the CSS crops each badge into its card.
+- No credential verification URLs were visible in the supplied screenshots, so the new cards do not invent verification links. Add public credential URLs when available.
+- The course names, issue dates and validity dates are transcribed from the supplied badge images. Check them against the issuing platforms before using them for formal verification.
